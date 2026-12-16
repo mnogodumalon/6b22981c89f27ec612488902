@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "en": {
+      "Alle Antworten ansehen": "View all responses",
+      "Antworten ausblenden": "Hide responses",
+      "Antworten warten bei {0} — Zeit, einen Termin festzulegen.": "Responses waiting at {0} — time to set a date.",
+      "Bearbeiten": "Edit",
+      "Geschlossen": "Closed",
+      "Geschlossene Umfragen": "Closed polls",
+      "Keine Antworten.": "No responses.",
+      "Keine offene Umfrage in dieser Ansicht.": "No open poll in this view.",
+      "Keine offene Umfrage — leg eine neue an und teile den Link.": "No open poll — create a new one and share the link.",
+      "Meiste Zusagen": "Most confirmations",
+      "Neue Umfrage": "New poll",
+      "Neueste Antworten": "Latest responses",
+      "Noch keine Antworten — teile den Link einer Umfrage.": "No responses yet — share a poll's link.",
+      "Noch keine Terminvorschläge.": "No date proposals yet.",
+      "Offen": "Open",
+      "Offene Umfragen": "Open polls",
+      "Ohne Antworten": "No responses",
+      "Termin festlegen & schließen": "Set date & close",
+      "{0} Ja": "{0} Yes",
+      "{0} Vielleicht": "{0} Maybe",
+      "{0} wartet noch auf die ersten Antworten.": "{0} is still waiting for the first responses."
+    }
+  },
+  "v": 1
+}
